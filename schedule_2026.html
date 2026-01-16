@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>令和8年（2026年） バレーボール年間予定表</title>
+    <style>
+        :root {
+            --primary-bg: #f0f4f8;
+            --card-bg: #ffffff;
+            --accent-color: #4f46e5;
+            /* Indigo */
+            --accent-hover: #4338ca;
+            --text-main: #1f2937;
+            --text-secondary: #6b7280;
+            --highlight-practice: #dbeafe;
+            /* Light blue */
+            --text-practice: #1e40af;
+            --highlight-tournament: #fce7f3;
+            /* Light pink */
+            --text-tournament: #9d174d;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.5;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.05em;
+        }
+
+        p.subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .month-card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        .month-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .month-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #f3f4f6;
+            padding-bottom: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .month-title span {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            font-weight: normal;
+        }
+
+        .schedule-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .schedule-item {
+            display: flex;
+            align-items: center;
+            padding: 0.5rem 0.75rem;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .date {
+            font-weight: bold;
+            width: 50px;
+            flex-shrink: 0;
+        }
+
+        .content {
+            flex-grow: 1;
+        }
+
+        .type-practice {
+            background-color: var(--highlight-practice);
+            color: var(--text-practice);
+        }
+
+        .type-tournament {
+            background-color: var(--highlight-tournament);
+            color: var(--text-tournament);
+            border-left: 4px solid var(--text-tournament);
+            font-weight: bold;
+        }
+
+        .type-off {
+            background-color: #f3f4f6;
+            /* Light gray */
+            color: #6b7280;
+            border-left: 4px solid #9ca3af;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 4rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>令和8年（2026年） バレーボール年間予定表</h1>
+        <p class="subtitle">2026 Annual Schedule (Predicted)</p>
+    </header>
+
+    <div class="grid">
+        <!-- Calendar Data Generated Below -->
+
+        <!-- 1月 -->
+        <article class="month-card">
+            <div class="month-title">1月 <span>January</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-off"><span class="date">3日</span><span class="content">正月休み</span></li>
+                <li class="schedule-item type-practice"><span class="date">10日</span><span class="content">通常練習 VSけやきさん
+                        (片平市民センター)</span></li>
+                <li class="schedule-item type-practice"><span class="date">17日</span><span class="content">新歓&ミーティング
+                        (五橋)</span></li>
+                <li class="schedule-item type-practice"><span class="date">21日</span><span class="content">練習試合VSピースさん
+                        (宮城野区中央) [水]</span></li>
+                <li class="schedule-item type-practice"><span class="date">24日</span><span class="content">通常練習
+                        (青葉区中央市民センター)</span></li>
+                <li class="schedule-item type-practice"><span class="date">31日</span><span class="content">通常練習
+                        (青葉区中央市民センター)</span></li>
+            </ul>
+        </article>
+
+        <!-- 2月 -->
+        <article class="month-card">
+            <div class="month-title">2月 <span>February</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-practice"><span class="date">7日</span><span class="content">通常練習
+                        (青葉区中央市民センター)</span></li>
+                <li class="schedule-item type-tournament"><span class="date">11日</span><span class="content">若林区長杯
+                        (本山製作所青葉アリーナ) [祝]</span></li>
+                <li class="schedule-item type-practice"><span class="date">14日</span><span class="content">通常練習
+                        (青葉区中央市民センター)</span></li>
+                <li class="schedule-item type-practice"><span class="date">17日</span><span class="content">代表者会議 (若林体育館)
+                        [火]</span></li>
+                <li class="schedule-item type-practice"><span class="date">21日</span><span class="content">通常練習
+                        (青葉区中央市民センター)</span></li>
+                <li class="schedule-item type-practice"><span class="date">28日</span><span class="content">通常練習
+                        (青葉区中央市民センター)</span></li>
+            </ul>
+        </article>
+
+        <!-- 3月 -->
+        <article class="month-card">
+            <div class="month-title">3月 <span>March</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-practice"><span class="date">4日</span><span class="content">単独練習
+                        (片平市民センター) [水]</span></li>
+                <li class="schedule-item type-practice"><span class="date">7日</span><span class="content">通常練習
+                        (榴岡生涯学習支援センター)</span></li>
+                <li class="schedule-item type-tournament"><span class="date">13日</span><span
+                        class="content">弥生大会【2・4・6部】 (若林体育館) [金]</span></li>
+                <li class="schedule-item type-practice"><span class="date">14日</span><span class="content">通常練習
+                        (場所未定・東ニ不可)</span></li>
+                <li class="schedule-item type-practice"><span class="date">21日</span><span class="content">単独練習
+                        (東中田市民センター)</span></li>
+                <li class="schedule-item type-practice"><span class="date">28日</span><span class="content">通常練習
+                        (場所未定・東ニ不可)</span></li>
+            </ul>
+        </article>
+
+        <!-- 4月 -->
+        <article class="month-card">
+            <div class="month-title">4月 <span>April</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-practice"><span class="date">4日</span><span class="content">練習VSけやきさん
+                        (片平市民センター)</span></li>
+                <li class="schedule-item type-practice"><span class="date">11日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">18日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">25日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-tournament"><span class="date">下旬</span><span
+                        class="content">審判研修会（既存・隔年参加）</span></li>
+            </ul>
+        </article>
+
+        <!-- 5月 -->
+        <article class="month-card">
+            <div class="month-title">5月 <span>May</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-off"><span class="date">2日</span><span class="content">GW休み</span></li>
+                <li class="schedule-item type-tournament"><span class="date">中旬</span><span
+                        class="content">青葉区民大会</span></li>
+                <li class="schedule-item type-practice"><span class="date">9日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">16日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">23日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">30日</span><span class="content">土曜練習</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- 6月 -->
+        <article class="month-card">
+            <div class="month-title">6月 <span>June</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-tournament"><span class="date">上旬</span><span class="content">青葉大会
+                        (予想)</span></li>
+                <li class="schedule-item type-tournament"><span class="date">中旬</span><span
+                        class="content">仙台学区民大会</span></li>
+                <li class="schedule-item type-practice"><span class="date">6日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">13日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">20日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">27日</span><span class="content">土曜練習</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- 7月 -->
+        <article class="month-card">
+            <div class="month-title">7月 <span>July</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-tournament"><span class="date">中旬</span><span class="content">仙台市総体</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">4日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">11日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">18日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">25日</span><span class="content">土曜練習</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- 8月 -->
+        <article class="month-card">
+            <div class="month-title">8月 <span>August</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-practice"><span class="date">1日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">8日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">15日</span><span class="content">土曜練習
+                        (お盆休み?)</span></li>
+                <li class="schedule-item type-practice"><span class="date">22日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">29日</span><span class="content">土曜練習</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- 9月 -->
+        <article class="month-card">
+            <div class="month-title">9月 <span>September</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-tournament"><span class="date">中旬</span><span class="content">仙台市民総合体育大会
+                        (予想)</span></li>
+                <li class="schedule-item type-practice"><span class="date">5日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">12日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">19日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">26日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-tournament"><span class="date">下旬</span><span
+                        class="content">審判認定講習会（新規）</span></li>
+            </ul>
+        </article>
+
+        <!-- 10月 -->
+        <article class="month-card">
+            <div class="month-title">10月 <span>October</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-tournament"><span class="date">上旬</span><span class="content">はづき大会
+                        (予想)</span></li>
+                <li class="schedule-item type-practice"><span class="date">3日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">10日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">17日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">24日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">31日</span><span class="content">土曜練習</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- 11月 -->
+        <article class="month-card">
+            <div class="month-title">11月 <span>November</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-tournament"><span class="date">中旬</span><span class="content">紅葉大会
+                        (予想)</span></li>
+                <li class="schedule-item type-tournament"><span class="date">中旬</span><span class="content">シニア大会</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">7日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">14日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">21日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">28日</span><span class="content">土曜練習</span>
+                </li>
+            </ul>
+        </article>
+
+        <!-- 12月 -->
+        <article class="month-card">
+            <div class="month-title">12月 <span>December</span></div>
+            <ul class="schedule-list">
+                <li class="schedule-item type-practice"><span class="date">5日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">12日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">19日</span><span class="content">土曜練習</span>
+                </li>
+                <li class="schedule-item type-practice"><span class="date">26日</span><span class="content">土曜練習
+                        (練習納め)</span></li>
+            </ul>
+        </article>
+
+    </div>
+
+    <div class="footer-note">
+        <p>※大会日程は例年の傾向に基づいた予測です。正式な案内をご確認ください。</p>
+    </div>
+
+</body>
+
+</html>

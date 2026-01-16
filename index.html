@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>東二バレーボールチーム ポータルサイト</title>
+    <meta name="description" content="東二バレーボールチームの公式ポータルサイトです。スケジュール、部費、ルールなどの情報を集約しています。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Password Protection Overlay -->
+    <div id="password-overlay" class="auth-overlay">
+        <div class="auth-card">
+            <span class="auth-icon">🏐</span>
+            <h2>東二 チーム ポータル</h2>
+            <p>パスワードを入力してください</p>
+            <form id="login-form">
+                <input type="password" id="password-input" placeholder="パスワード" required autocomplete="off">
+                <button type="submit">ログイン</button>
+            </form>
+            <p id="error-message" class="error-text" style="display: none;">パスワードが正しくありません</p>
+        </div>
+    </div>
+
+    <div class="app-container" style="display: none;">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">🏐</span>
+                    <span class="logo-text">東二 チーム</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li class="nav-item active" data-target="home">
+                    <span class="icon">🏠</span> <span class="label">TOP</span>
+                </li>
+                <li class="nav-item" data-target="schedule">
+                    <span class="icon">📅</span> <span class="label">スケジュール</span>
+                </li>
+                <li class="nav-item" data-target="costs">
+                    <span class="icon">💰</span> <span class="label">部費・経費</span>
+                </li>
+                <li class="nav-item" data-target="federation-rules">
+                    <span class="icon">📜</span> <span class="label">連盟ルール</span>
+                </li>
+                <li class="nav-item" data-target="game-rules">
+                    <span class="icon">⚔️</span> <span class="label">8人制ルール</span>
+                </li>
+                <li class="nav-item" data-target="training">
+                    <span class="icon">🏃</span> <span class="label">戦略・練習メニュー</span>
+                </li>
+                <li class="nav-item" data-target="drill-rules">
+                    <span class="icon">📝</span> <span class="label">練習の約束事</span>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>&copy; 2026 East2 VB</p>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <!-- TOP Section -->
+            <section id="home" class="page-section active">
+                <div class="hero-banner">
+                    <div class="hero-content">
+                        <h1>東二バレーボールチーム</h1>
+                        <p>Enjoy Volleyball, Build Community.</p>
+                        <div class="quick-status">
+                            <span class="status-badge">Next Practice: 土曜日 13:00~</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-grid">
+                    <div class="glass-card welcome-card">
+                        <h2>ようこそ</h2>
+                        <p>東二バレーボールチームのポータルサイトへ！<br>このサイトでは、チーム運営に必要な情報をまとめています。最新のスケジュールやルール、経費についてこちらから確認してください。</p>
+
+                        <div class="info-grid">
+                            <div class="info-box">
+                                <span class="label">練習場所</span>
+                                <span class="value">東二番丁小学校 体育館</span>
+                            </div>
+                            <div class="info-box">
+                                <span class="label">主な活動日</span>
+                                <span class="value">毎週土曜日</span>
+                            </div>
+                        </div>
+
+                        <ul class="feature-list">
+                            <li><span>✅</span> 最新の年間スケジュールを確認</li>
+                            <li><span>✅</span> 部費の支払いタイミングを確認</li>
+                            <li><span>✅</span> 試合ルールの再確認</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Schedule Section -->
+            <section id="schedule" class="page-section">
+                <header class="section-header">
+                    <h2>📅 2026年 年間スケジュール</h2>
+                    <p>練習日、大会日程、会議等の予定です。</p>
+                </header>
+                <div class="schedule-container">
+                    <!-- Schedule content will be injected or embedded -->
+                    <iframe src="schedule_2026.html" class="embedded-content" frameborder="0"></iframe>
+                </div>
+            </section>
+
+            <!-- Costs Section -->
+            <section id="costs" class="page-section">
+                <header class="section-header">
+                    <h2>💰 部費・経費について</h2>
+                    <p>活動諸経費・会費のご案内です。</p>
+                </header>
+                <div class="costs-layout">
+                    <!-- Main Fee Card -->
+                    <div class="glass-card fee-main-card">
+                        <div class="card-header-flex">
+                            <h3>部費について</h3>
+                            <div class="price-tag">500<span>円 / 月</span></div>
+                        </div>
+                        <div class="fee-details-grid">
+                            <div class="fee-detail">
+                                <strong>集金タイミング</strong>
+                                <p>4月と10月の年2回、半年分（3,000円）を一括で集金します。</p>
+                            </div>
+                            <div class="fee-detail">
+                                <strong>支払期間</strong>
+                                <p>【前期】4月〜9月 / 【後期】10月〜3月</p>
+                            </div>
+                            <div class="fee-detail warning-box">
+                                <p>※半年ごとの回収のため、年度途中の退部・休部による返金は原則行っていません。</p>
+                            </div>
+                            <div class="fee-detail trial-box">
+                                <strong>体験入部</strong>
+                                <p>最初の1〜3回程度は無料でお試しいただけます。入部が決定した月からのお支払いとなります。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="costs-sub-grid">
+                        <!-- Transport Card -->
+                        <div class="glass-card">
+                            <h3>🚗 交通費・駐車場代</h3>
+                            <ul class="detail-list">
+                                <li><strong>駐車場代の補填:</strong> 遠征等で発生した場合は部費から支給（例：300円程度）。</li>
+                                <li><strong>お車代の支給:</strong> 同乗者から運転者へ300円を人数で割り勘してお支払いください。</li>
+                                <li><strong>自己都合:</strong> 同乗可能な車があるのに自己都合で出す場合は自己負担です。</li>
+                            </ul>
+                        </div>
+                        <!-- Annual Costs -->
+                        <div class="glass-card">
+                            <h3>📅 年間でかかる主な経費</h3>
+                            <ul class="cost-list">
+                                <li><span>家庭婦人連盟登録料</span> <span class="price">4,000〜5,000円</span></li>
+                                <li><span>試合参加費（1大会目安）</span> <span class="price">約4,000円</span></li>
+                                <li><span>審判講習代</span> <span class="price">約2,000円</span></li>
+                            </ul>
+                            <div class="cost-note">
+                                <p>※その他、市民センター利用料や備購入（ボール等）に充てられます。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Federation Rules Section -->
+            <section id="federation-rules" class="page-section">
+                <header class="section-header">
+                    <h2>📜 家庭婦人連盟ルール（抜粋）</h2>
+                    <p>登録資格や移籍に関する重要な規定です。</p>
+                </header>
+                <div class="rules-container">
+                    <div class="glass-card">
+                        <h3>登録資格</h3>
+                        <ul class="check-list">
+                            <li>宮城県内に居住していること</li>
+                            <li>原則既婚者（40歳以上は未婚でも可）</li>
+                            <li>「皮ボール」との重複登録は不可</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card warning">
+                        <h3>チーム移動の制限</h3>
+                        <p>一度登録すると、年度内の他チームへの移籍は理由を問わず認められません。所属チームが解散した場合も同様です。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Game Rules Section -->
+            <section id="game-rules" class="page-section">
+                <header class="section-header">
+                    <h2>⚔️ 8人制バレーボール競技規則</h2>
+                    <p>試合で適用される主なルールとマナーです。</p>
+                </header>
+                <div class="game-rules-grid">
+                    <div class="glass-card">
+                        <div class="card-header"><span class="badge">基本</span></div>
+                        <ul class="rule-list">
+                            <li><strong>プレー人数:</strong> 8人（ローテーション制）</li>
+                            <li><strong>コート:</strong> 16m × 8m</li>
+                            <li><strong>ネット高:</strong> 2m 20cm</li>
+                            <li><strong>使用球:</strong> 4号ゴムボール</li>
+                            <li><strong>試合:</strong> 15点先取（3セット）、ラリーポイント</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-header"><span class="badge server">サーブ</span></div>
+                        <ul class="rule-list">
+                            <li><strong>アンダーハンド限定:</strong> オーバーハンドは反則です。</li>
+                            <li><strong>サーブ:</strong> サーブは1回までです。</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-header"><span class="badge ball">プレイ</span></div>
+                        <ul class="rule-list">
+                            <li><strong>ネットタッチ:</strong> ネットに触れた後は4回までOK。</li>
+                            <li><strong>ブロック:</strong> ブロックの接触は1回に数えます。</li>
+                            <li><strong>アタック:</strong> バック選手はアタックライン前でジャンプして攻撃できない。</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Training & Strategy Section -->
+            <section id="training" class="page-section">
+                <header class="section-header">
+                    <h2>🏃 戦略・練習メニュー</h2>
+                    <p>大会に向けた11回集中プログラムとチーム戦略です。</p>
+                </header>
+
+                <div class="strategy-grid">
+                    <div class="glass-card strategy-card">
+                        <h3>🏆 大会必勝3か条</h3>
+                        <div class="strategy-badges">
+                            <span class="stat-badge">声出し100%</span>
+                            <span class="stat-badge">足から動く</span>
+                            <span class="stat-badge">コースを狙う</span>
+                        </div>
+                        <ul class="rule-list">
+                            <li><strong>お見合いゼロ:</strong> 迷ったら「自分が取る！」と先に叫ぶ。</li>
+                            <li><strong>Aパス徹底:</strong> チャンスボールこそ足を止めて、高くセッターへ。</li>
+                            <li><strong>頭脳派攻撃:</strong> 強打が打てない時は、相手の間に落とす・奥を狙う。</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card comm-card">
+                        <h3>🗣️ チャンスボールの声出しルール</h3>
+                        <div class="comm-flow">
+                            <div class="comm-step">
+                                <span class="step-label">1. 発見</span>
+                                <div class="voice-bubble">「チャンス！」</div>
+                                <p>相手が返してくると分かった瞬間、全員で叫ぶ。</p>
+                            </div>
+                            <div class="comm-step">
+                                <span class="step-label">2. 宣言</span>
+                                <div class="voice-bubble highlight">「ハイ！」</div>
+                                <p>自分が取ると決めた人が大きく。早さが命。</p>
+                            </div>
+                            <div class="comm-step">
+                                <span class="step-label">3. 承認</span>
+                                <div class="voice-bubble">「オッケー！」</div>
+                                <p>周りの人は「任せた」の意味で声をかけ、道を開ける。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card formation-card">
+                        <h3>🔄 チャンス時のフォーメーション移動</h3>
+                        <p class="card-subtitle">「チャンス！」の声で、全員が攻撃の形へ移行します。</p>
+                        <div class="move-grid">
+                            <div class="move-item">
+                                <div class="move-icon">🏃‍♀️💨</div>
+                                <strong>セッター</strong>
+                                <p>ネット際（定位置）へ素早く移動。トスの準備を最優先。</p>
+                            </div>
+                            <div class="move-item">
+                                <div class="move-icon">🔙✨</div>
+                                <strong>アタッカー</strong>
+                                <p>大きく後ろに下がる（開く）。助走の距離を確保して攻撃に備える。</p>
+                            </div>
+                            <div class="move-item">
+                                <div class="move-icon">🛡️🧘</div>
+                                <strong>レシーバー</strong>
+                                <p>取る人以外は、アタッカーが下がったスペースやカバーへ。全体を見る。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="training-timeline">
+                    <div class="timeline-item">
+                        <div class="day-circle">1</div>
+                        <div class="training-content">
+                            <h4>コミュニケーションの徹底</h4>
+                            <p>「チャンス！」「ハイ！」「オッケー！」の3ステップを体に覚え込ませます。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item theme-game">
+                        <div class="day-circle">2</div>
+                        <div class="training-content">
+                            <h4>【実戦】ゲーム練習(1)</h4>
+                            <p>現状の課題（お見合いや移動）を実戦形式で洗い出し、意識の共有を図ります。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="day-circle">3</div>
+                        <div class="training-content">
+                            <h4>チャンスボールの精度向上</h4>
+                            <p>ゲームでの反省を活かし、セッターへ高く柔らかいパスを送る練習を徹底します。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="day-circle">4</div>
+                        <div class="training-content">
+                            <h4>フォーメーション移動(基)</h4>
+                            <p>セッターの定位置移動と、アタッカーが助走距離を取る動きを繰り返し確認します。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item theme-game">
+                        <div class="day-circle">5</div>
+                        <div class="training-content">
+                            <h4>【実戦】ゲーム練習(2)</h4>
+                            <p>移動のルールが機能しているか確認。中盤戦での連携ミスを減らすことに注力。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="day-circle">6</div>
+                        <div class="training-content">
+                            <h4>スマートな攻撃とコース</h4>
+                            <p>フェイントやエンドライン際への使い分けなど、決定力を補うコース打ちを練習。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="day-circle">7</div>
+                        <div class="training-content">
+                            <h4>サーブ＆サーブレシーブ</h4>
+                            <p>唯一の個人攻撃であるサーブの強化と、守備の陣形・連携を再度固めます。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="day-circle">8</div>
+                        <div class="training-content">
+                            <h4>フォロー意識と繋ぎの強化</h4>
+                            <p>乱れたボールを全員で追う、繋ぐ。お見合いを恐れないフォローの声を徹底。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="day-circle">9</div>
+                        <div class="training-content">
+                            <h4>戦術シミュレーション</h4>
+                            <p>得点状況に応じたリスク管理。終盤の粘りを作るためのポジショニング確認。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item theme-small">
+                        <div class="day-circle">10</div>
+                        <div class="training-content">
+                            <h4>【少人数】個別強化・調整</h4>
+                            <p>各自の課題を個別にクリア。細かい技術や連携の最終チェックを行います。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item theme-small">
+                        <div class="day-circle">11</div>
+                        <div class="training-content">
+                            <h4>【少人数】最終調整＆結束</h4>
+                            <p>サーブ、二段トスなど、精度を高めて最高の笑顔で大会へ備えます。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Drill Rules Section -->
+            <section id="drill-rules" class="page-section">
+                <header class="section-header">
+                    <h2>📝 練習の約束事</h2>
+                    <p>一つ一つの練習に意図を持って取り組み、チーム力を底上げしましょう。</p>
+                </header>
+
+                <div class="drill-grid">
+                    <div class="glass-card drill-card">
+                        <div class="drill-header">
+                            <span class="drill-badge">基本</span>
+                            <h3>🏐 パス練習</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li>丁寧に<strong>フォームを確認</strong>する。</li>
+                            <li>常に<strong>セッターに上げる</strong>ことを意識する。</li>
+                            <li>「ハイ！」の声出しを徹底。</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card drill-card">
+                        <div class="drill-header">
+                            <span class="drill-badge highlight">重要</span>
+                            <h3>🤝 対人レシーブ（ペッパー）</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li>打ち手は<strong>7割の力でミートを意識</strong>する。</li>
+                            <li>受け手は<strong>腕で作る面</strong>を意識する。</li>
+                            <li>レシーブ後すぐに次に備える。</li>
+                            <li>諦めずに最後の一歩まで追いかける！</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card drill-card">
+                        <div class="drill-header">
+                            <span class="drill-badge">守備</span>
+                            <h3>△ 3人レシーブ</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li>打ち手は<strong>プレーヤーの間</strong>を狙う。</li>
+                            <li>ボールに関わらない人は<strong>カバーリング</strong>を意識。</li>
+                            <li>絶対に<strong>ボールを落とさない</strong>強い意識を！</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card drill-card">
+                        <div class="drill-header">
+                            <span class="drill-badge">戦術</span>
+                            <h3>📐 シート練習</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li>セッターを入れて<strong>フォーメーション</strong>を確認。</li>
+                            <li>ボール回しは<strong>ゆっくり・大きく</strong>。（自分たちの時間を最大化）</li>
+                            <li>相手コートに返さず、自分たちのコート内で完結させる。</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card drill-card">
+                        <div class="drill-header">
+                            <span class="drill-badge alert">連携</span>
+                            <h3>🛡️ サーブカット</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li>8人で入り、誰が取るかを<strong>瞬時に決める</strong>。</li>
+                            <li><strong>ネットを超える前</strong>に声を出す。</li>
+                            <li>「ハイ」「前」「後ろ」「お願い」を具体的に。</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card drill-card">
+                        <div class="drill-header">
+                            <span class="drill-badge success">攻撃</span>
+                            <h3>⚔️ スパイク練習</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li>強さよりも<strong>コース</strong>を意識する。</li>
+                            <li><strong>コートの奥</strong>や<strong>プレーヤーの間</strong>を狙う。</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card drill-card full-width">
+                        <div class="drill-header">
+                            <span class="drill-badge gold">最優先</span>
+                            <h3>🌟 チャンスボールの処理</h3>
+                        </div>
+                        <p class="drill-summary">攻撃の起点はここから！確実に処理しましょう。</p>
+                        <ul class="rule-list">
+                            <li><strong>Aパス（セッターを動かさないパス）</strong>を絶対意識。</li>
+                            <li>チャンスこそ丁寧に、高く、柔らかく返す。</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
